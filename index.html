@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>김지환 포트폴리오 CV</title>
+    <meta
+      name="description"
+      content="김지환 포트폴리오 CV를 웹에서 바로 확인할 수 있는 정적 페이지입니다."
+    >
+    <meta property="og:title" content="김지환 포트폴리오 CV">
+    <meta
+      property="og:description"
+      content="김지환 포트폴리오 CV를 웹에서 바로 확인하세요."
+    >
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Portfolio CV</p>
+        <h1>김지환 포트폴리오</h1>
+      </div>
+      <a class="download-link" href="assets/kim-jihwan-portfolio-cv.pdf" download>
+        PDF 다운로드
+      </a>
+    </header>
+
+    <main class="viewer-shell" aria-label="김지환 포트폴리오 PDF 뷰어">
+      <iframe
+        class="pdf-viewer"
+        src="assets/kim-jihwan-portfolio-cv.pdf#view=FitH"
+        title="김지환 포트폴리오 CV PDF"
+      ></iframe>
+
+      <p class="fallback">
+        PDF가 보이지 않으면
+        <a href="assets/kim-jihwan-portfolio-cv.pdf">여기에서 직접 열어보세요.</a>
+      </p>
+    </main>
+  </body>
+</html>
